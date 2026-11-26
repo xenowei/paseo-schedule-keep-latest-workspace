@@ -1,0 +1,14 @@
+{
+  "id": "schedule-keep-latest-workspace",
+  "name": "Schedule Keep Latest Workspace",
+  "description": "Automatically archives older idle workspaces for the same Paseo schedule whenever a new scheduled workspace is created.",
+  "requirements": {
+    "paseo": ">=0.17.4"
+  },
+  "translations": {
+    "zh-CN": {
+      "name": "定时任务单工作区保留",
+      "description": "当定时任务创建新工作区时，自动归档同一任务更早的空闲工作区，始终仅保留最新一个。"
+    }
+  }
+}

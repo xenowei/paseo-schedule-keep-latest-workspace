@@ -1,0 +1,28 @@
+{
+  "name": "schedule-keep-latest-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Automatically archives older idle workspaces for the same Paseo schedule whenever a new scheduled workspace is created.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xenowei/paseo-schedule-keep-latest-workspace.git"
+  },
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "OVERVIEW.*.md",
+    "LICENSE",
+    "index.server.ts",
+    "server/archive-old-schedule-workspaces.ts"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test server/archive-old-schedule-workspaces.test.mjs"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.17.4",
+    "@types/node": "^22.15.3",
+    "typescript": "^5.9.3"
+  }
+}
